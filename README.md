@@ -4,7 +4,7 @@ Welcome to my GitHub profile! I'm a developer focused on **Data Science** and **
 
 Professionally, I'm an **Electrical Engineer in process automation**. I combine the precision of engineering with the creativity of software development to solve complex problems.
 
-🌐 [swyss.github.io](https://swyss.github.io/) · 📧 [swyss.github@gmail.com](mailto:swyss.github@gmail.com)
+📧 [swyss.github@gmail.com](mailto:swyss.github@gmail.com)
 
 ## ⚒️ Tech Stack
 
