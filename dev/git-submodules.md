@@ -1,141 +1,65 @@
-# Git Submodules Cheat-Sheet
+# Git Submodules Cheat Sheet
 
-Git Submodules allow you to keep a Git repository as a subdirectory of another Git repository. This is useful for including libraries, frameworks, or other external projects that your project depends on.
+A submodule keeps one Git repository as a subdirectory of another. This is useful for libraries, frameworks or other projects that yours depends on. The parent repository records one specific commit of each submodule.
 
-## Quick and Dirty
+## Add a submodule
 
-1. **clone a repository**
-```console
-git clone <repository-url>
-```
-2. **check status**
-```console
-git status
-```
-> check if everything is ok
-
-3. **add a submodule**
-> no need for creating folder (git submodule add, will do it for you)
-```console
-git submodule add <repository-url> 
-```
-> repository-url is needed -> create a git-repo first
-
-4. **check status**
-```console
-git status
-```
-
-5. **update and commit**
-```console
-git add .
-git commit -m "Add GitHub submodule"
-```
-
-## Adding a Submodule
-
-1. **Add the submodule:** Navigate to your main project directory and use the command:
+The submodule's repository must already exist. Git creates the folder and clones the content for you.
 
 ```console
 git submodule add <repository-url> <path/to/submodule>
+git commit -m "Add submodule"
 ```
 
-Replace `<repository-url>` with the URL of the repository you want to add as a submodule and `<path/to/submodule>` with the path within your main project where the submodule should be placed.
+Without a path, Git uses the repository name as the folder name.
 
-2. **Initialize the submodule:** After adding a submodule, you need to initialize it:
-
-```console
-git submodule init
-```
-
-
-3. **Clone submodule content:** To clone the content of the submodule and check out the appropriate commit, use:
-
-```console
-git submodule update
-```
-
-
-## Cloning a Project with Submodules
-
-When you clone a repository that contains submodules, the submodule directories are initialized, but they will be empty. To initialize and clone the submodules, use:
+## Clone a project with submodules
 
 ```console
 git clone --recurse-submodules <repository-url>
 ```
 
-Alternatively, if you've already cloned the repository, you can initialize and update the submodules with:
+After a normal clone, the submodule directories are empty. Fill them with:
 
 ```console
 git submodule update --init --recursive
 ```
 
+## Update submodules
 
-## Pulling Changes in Submodules
+Check out the commits recorded in the parent repository, for example after `git pull`:
 
-To pull changes from the upstream in all submodules, use:
+```console
+git submodule update --init --recursive
+```
+
+Move the submodules to the latest commit of their remote branch, then record the new state in the parent repository:
 
 ```console
 git submodule update --remote
+git add <path/to/submodule>
+git commit -m "Update submodule"
 ```
 
-This command fetches new changes from the upstream of all submodules and updates the working directory to the commit specified in the superproject.
+## Change code inside a submodule
 
-## Pushing Changes to Submodules
-
-If you make changes within a submodule and want to push them back to the submodule's repository, you need to:
-
-
-1. **Navigate to the submodule directory:**
+Submodules are usually in a "detached HEAD" state, so switch to a branch before committing.
 
 ```console
 cd <path/to/submodule>
-```
-
-
-2. **Commit and push as usual:**
-
-```console
+git switch <branch-name>
 git commit -am "Your commit message"
 git push
 ```
 
+Then record the new commit in the parent repository with `git add <path/to/submodule>` and a commit. Push the submodule first. Otherwise, others cannot fetch the commit that the parent points to.
 
-## Removing a Submodule
-
-To remove a submodule, you need to:
-1. **Delete the relevant section from the `.gitmodules` file.**
-2. **Stage the `.gitmodules` changes:**
+## Remove a submodule
 
 ```console
-git add .gitmodules
+git submodule deinit -f <path/to/submodule>
+git rm -f <path/to/submodule>
+git commit -m "Remove submodule"
 ```
 
-3. **Delete the relevant section from `.git/config`.**
-4. **Remove the submodule files from the working tree:**
-
-```console
-git rm --cached <path/to/submodule>
-```
-
-5. **Commit your changes:**
-
-```console
-git commit -m "Removed submodule"
-```
-
-6. **Delete the now untracked submodule files:**
-
-```console
-rm -rf <path/to/submodule>
-```
-
-
-Remember, when working with submodules, it's important to communicate with your team about changes to submodules to ensure everyone's repository stays in sync.
-
-
-
-
-
-
-
+`git rm` also removes the entry from `.gitmodules`. `-f` discards local changes in the submodule, so push anything you want to keep first. To add a submodule at the same path again later, also delete `.git/modules/<path/to/submodule>`.

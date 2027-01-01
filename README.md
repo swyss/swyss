@@ -1,129 +1,146 @@
-### Hi there 👋
+# Hi there 👋
 
-Welcome to my GitHub profile!
-I'm a developer deeply engrossed in Data Science and Fullstack Development, constantly exploring the synergies between data and design to create impactful solutions.
+Welcome to my GitHub profile! I'm a developer focused on **Data Science** and **Fullstack Development**, exploring how data and design work together to create useful solutions.
 
-there is more 👉 https://swyss.github.io/
+Professionally, I'm an **Electrical Engineer in process automation**. I combine the precision of engineering with the creativity of software development to solve complex problems.
 
-🤙 Beyond my passion for data and design, my professional journey is anchored in the world of automation, where I apply my expertise as an Electrical Engineer in process automation. Balancing the precision of engineering with the creativity of software development, I bring a unique perspective to every project, marrying the disciplines to innovate and solve complex challenges.
+🌐 [swyss.github.io](https://swyss.github.io/) · 📧 [swyss.github@gmail.com](mailto:swyss.github@gmail.com)
 
-📧 contact me @: swyss.github@gmail.com 
+## ⚒️ Tech Stack
 
-<!-- <ul>
-    <li> <a href="https://github.com/uller-dev" class="github-link">
-            <img src="Assets/github_icon.png" alt="GitHub" class="github-icon">
-            GitHub/uller
-        </a></li>
-        <li> <a href="https://github.com/uller-dev" class="github-link">
-            <img src="Assets/github_icon.png" alt="Instagram" class="instagram-icon">
-            Instagram
-        </a></li>
-        <li> <a href="https://github.com/uller-dev" class="github-link">
-            <img src="Assets/X_icon.png" alt="X" class="github-icon">
-            X/uller
-        </a></li>
-</ul> -->
+What I use most:
 
-## ⚒️ Technologies & Tools
+- **Frameworks:** [Avalonia](https://avaloniaui.net/), [ASP.NET](https://dotnet.microsoft.com/en-us/apps/aspnet), [Vue.js](https://vuejs.org/), [Quasar](https://quasar.dev/), [Spring Boot](https://spring.io/projects/spring-boot)
+- **Databases:** [MongoDB](https://www.mongodb.com/), [PostgreSQL](https://www.postgresql.org/)
+- **Tools:** [Docker](https://www.docker.com/), [Jenkins](https://www.jenkins.io/), [JetBrains Rider](https://www.jetbrains.com/rider/), [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 
-Here's a list of technologies I frequently use in my projects:
+<details>
+<summary><b>Everything I have worked with</b></summary>
+<br>
 
-- **Languages:**
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-13801b?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-13801b?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/Cs-13801b?style=for-the-badge&logo=csharp&logoColor=white)
-![VisualBasic](https://img.shields.io/badge/VisualBasic-13801b?style=for-the-badge&logo=visualbasic&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Visual Basic](https://img.shields.io/badge/Visual%20Basic-5C2D91?style=flat-square&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-5E5086?style=flat-square&logo=haskell&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3)
+**Frontend**
 
-- **Frameworks/Libraries:**
-  - [Avalonia](https://avaloniaui.net/) - A cross-platform XAML-based UI framework.
-  - [ASP.NET](https://dotnet.microsoft.com/en-us/apps/aspnet) - A framework for building web apps and services with .NET and C#.
-  - [Vue.js](https://vuejs.org/) - The Progressive JavaScript Framework.
-  - [Quasar](https://quasar.dev/) - A Quasar Framework that allows developers to quickly build high-performance VueJS user interfaces in record time.
-  - [Spring Boot](https://spring.io/projects/spring-boot) - Spring Boot makes it easy to create stand-alone, production-grade Spring based Applications.
-- **Databases:**
-  - [MongoDB](https://www.mongodb.com/) - The database for modern applications.
-  - [PostgreSQL](https://www.postgresql.org/) - The World's Most Advanced Open Source Relational Database.
-- **IDEs:**
-  - [JetBrains Rider](https://www.jetbrains.com/rider/) - A cross-platform .NET IDE.
-  - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - The Java IDE for Professional Developers by JetBrains.
-- **Tools:**
-  - [Docker](https://www.docker.com/) - Docker is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers..
-  - [Jenkins](https://www.jetbrains.com/idea/) - Jenkins is an open source automation server. 
-- **Software-Engineering:**
-  - > [SWE](https://github.com/swyss/Software-Engineering)
-- **Templates:**
-  - >
-- **Best Js-Packages:**
-  - > [momentjs](https://momentjs.com/) - Parse, validate, manipulate, and display dates and times in JavaScript.
-  - > [pinia.vuejs](https://pinia.vuejs.org/) - Type Safe, Extensible, and Modular by design. Forget you are even using a store.
-  - > [FLOW](https://flow.org/) - FLOW IS A STATIC TYPE CHECKER FOR JAVASCRIPT.
-  - > [lodash](https://lodash.com/) - A modern JavaScript utility library delivering modularity, performance & extras.
-  - > [dotenvx](https://dotenvx.com/) - a better dotenv–from the creator of dotenv
-- **ShowCases:**
-    - > [MyPy](https://github.com/swyss/MyPy) - My Python Cake
-    - > [BobTheBot](https://github.com/swyss/BobTheBot) - My Python Bot
-- **🔖 Compendium**
-    - > [intern - git](./dev/git_readme.md)
-      > 
-## 🏆 GitHub Trophy:
-[![trophy](https://github-profile-trophy.vercel.app/?username=swyss&theme=onedark)](https://github.com/swyss/github-profile-trophy)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Quasar](https://img.shields.io/badge/Quasar-16B7FB?style=flat-square&logo=quasar&logoColor=black)
+![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=flat-square&logo=vuetify&logoColor=AEDDFF)
+![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=flat-square&logo=angular&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Babel](https://img.shields.io/badge/Babel-F9DC3E?style=flat-square&logo=babel&logoColor=black)
+![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=flat-square&logo=eslint&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
 
-## 📊 GitHub Stats:
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=swyss&show_icons=true&theme=dark&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=swyss&theme=dark&hide_border=false&count_private=true)<br/>
-<!-- ![](https://github-readme-stats.vercel.app/api/top-langs/?username=swyss&theme=dark&hide_border=false&include_all_commits=true&count_private=true) -->
+**Backend & Desktop**
 
-![My user statistics](images/userstats.svg)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-5C2D91?style=flat-square&logo=blazor&logoColor=white)
+![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square&logo=avaloniaui&logoColor=white)
+![Xamarin](https://img.shields.io/badge/Xamarin-3199DC?style=flat-square&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-217346?style=flat-square&logo=qt&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Apache](https://img.shields.io/badge/Apache-D42029?style=flat-square&logo=apache&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 
-<!-- ## 
+**Databases**
 
-### git
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=firebase&logoColor=white)
 
-#### general
+**Data Science**
 
-[intern - git](./dev/git_readme.md)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black)
 
-[extern (atlassian) - git](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
+**DevOps & Cloud**
 
-#### submodules
+![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-2C5263?style=flat-square&logo=jenkins&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0072C6?style=flat-square&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-121013?style=flat-square&logo=github&logoColor=white)
+![Vagrant](https://img.shields.io/badge/Vagrant-1563FF?style=flat-square&logo=vagrant&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white)
 
-[intern - git submodules](./dev/git-submodules.md)
+**Hardware & Tools**
 
-#### gitflow
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
+![Rider](https://img.shields.io/badge/Rider-000000?style=flat-square&logo=rider&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0A0FFF?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172BF4?style=flat-square&logo=confluence&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-026AA7?style=flat-square&logo=trello&logoColor=white)
+![GIMP](https://img.shields.io/badge/GIMP-657D8B?style=flat-square&logo=gimp&logoColor=white)
 
-[extern (atlassian) - gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+</details>
 
-#### conventions
+## 📊 GitHub Stats
 
-[intern - Extended Git Commit Concept](./dev/git_ExtendedGitCommit.md)
+![GitHub activity statistics](images/userstats.svg)
 
-[extern - Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) -->
-## 📦 Link-List:
-[quasar-awesome](https://github.com/quasarframework/quasar-awesome) - A list of awesome things related to Quasar
-
-[best-javascript-libraries](https://tatum.io/blog/best-javascript-libraries) - best-javascript-libraries
-
-[bestofjs](https://bestofjs.org/) - Best of JS
-
-## 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![Quasar](https://img.shields.io/badge/Quasar-16B7FB?style=for-the-badge&logo=quasar&logoColor=black) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![Xamarin](https://img.shields.io/badge/Xamarin-3199DC?style=for-the-badge&logo=xamarin&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=InfluxDB&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![AZUREDEVOPS](https://img.shields.io/badge/azuredevops-0078D7.svg?style=for-the-badge&logo=azuredevops&logoColor=white&color=%230078D7) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![PROMETHEUS](https://img.shields.io/badge/prometheus-E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white&color=%23E6522C) ![SONARQUBE](https://img.shields.io/badge/sonarqube-4E9BCD.svg?style=for-the-badge&logo=sonarqube&logoColor=white&color=%234E9BCD) ![Vagrant](https://img.shields.io/badge/vagrant-%231563FF.svg?style=for-the-badge&logo=vagrant&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=swyss&theme=dark)
 
 ## 🎓 Education
 
-- Electromechanic (Vocational Training) [EQF4]
-- Vocational Baccalaureate (Higher education entrance qualification) [EQF5]
-- Professional Bachelor in Electrical Engineering (Automation/Electronics) [EQF6-7]
-- Professional Bachelor in Computer Science (Software-Engineering) [EQF6-7]
-- Bachelor of Science in Computer Science (Application-Development/Distributed Systems)
+- Bachelor of Science in Computer Science (Application Development / Distributed Systems)
+- Professional Bachelor in Computer Science (Software Engineering) [EQF 6-7]
+- Professional Bachelor in Electrical Engineering (Automation / Electronics) [EQF 6-7]
+- Vocational Baccalaureate (higher education entrance qualification) [EQF 5]
+- Electromechanic (vocational training) [EQF 4]
 
-## ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+## 🔖 Compendium
 
+**Git**
 
-![](https://komarev.com/ghpvc/?username=swyss)
+- [Git cheat sheet](dev/git-cheatsheet.md)
+- [Git submodules](dev/git-submodules.md)
+- [Extended commit conventions](dev/git-commit-conventions.md), based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+- Atlassian tutorials: [setting up a repository](https://www.atlassian.com/git/tutorials/setting-up-a-repository), [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
+**JavaScript**
+
+- [Pinia](https://pinia.vuejs.org/): type-safe, modular store for Vue
+- [Lodash](https://lodash.com/): general-purpose utility library
+- [Moment.js](https://momentjs.com/): parse, validate and display dates and times
+- [Flow](https://flow.org/): static type checker
+- [dotenvx](https://dotenvx.com/): a better dotenv, from the creator of dotenv
+- Collections: [Best of JS](https://bestofjs.org/), [awesome Quasar](https://github.com/quasarframework/quasar-awesome), [best JavaScript libraries](https://tatum.io/blog/best-javascript-libraries)
+
+---
+
+![Random dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+![Profile views](https://komarev.com/ghpvc/?username=swyss)
